@@ -1,3 +1,5 @@
+import { PHONE_DISPLAY, PHONE_TEL } from "@/lib/phone";
+
 export function Hero() {
   return (
     <section className="hero" id="top">
@@ -8,6 +10,9 @@ export function Hero() {
         <div className="hero-actions">
           <a className="btn btn-primary" href="#contact">
             Get a Free Quote
+          </a>
+          <a className="btn btn-secondary" href={PHONE_TEL}>
+            Call {PHONE_DISPLAY}
           </a>
         </div>
       </div>
