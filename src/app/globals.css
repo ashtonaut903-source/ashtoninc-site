@@ -929,22 +929,49 @@ h3 {
   .audit-card .btn,
   .confirm .btn,
   .leads-login-card .btn,
-  .leads-toolbar .btn,
-  .mobile-quote-bar .btn {
+  .leads-toolbar .btn {
     width: 100%;
   }
 
   .mobile-quote-bar {
-    display: block;
+    display: grid;
+    grid-template-columns: minmax(88px, 0.38fr) minmax(0, 1fr);
+    gap: 10px;
     position: fixed;
     left: 0;
     right: 0;
     bottom: 0;
     z-index: 12;
+    width: 100%;
+    max-width: 100%;
     padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
     background: rgba(243, 239, 230, 0.96);
     border-top: 1px solid var(--line);
   }
+
+  .mobile-quote-bar .btn {
+    width: 100%;
+    min-width: 0;
+    padding-inline: 12px;
+  }
+}
+
+.contact-phone {
+  margin-top: 18px;
+}
+
+.contact-phone a,
+.footer-phone {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contact-phone a {
+  color: var(--copper-dark);
 }
 
 a:focus-visible,

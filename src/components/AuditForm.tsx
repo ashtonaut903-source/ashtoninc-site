@@ -2,6 +2,7 @@
 
 import { FormEvent, useState } from "react";
 import { TRADES } from "@/lib/audit";
+import { PHONE_DISPLAY, PHONE_TEL } from "@/lib/phone";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -60,6 +61,10 @@ export function AuditForm() {
             <li>Website previews are free.</li>
             <li>We keep the reply short and clear.</li>
           </ul>
+          <p className="contact-phone">
+            Prefer to call?{" "}
+            <a href={PHONE_TEL}>Call {PHONE_DISPLAY}</a>
+          </p>
         </div>
         <div className="audit-card">
           {status === "success" ? (
