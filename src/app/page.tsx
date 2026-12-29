@@ -7,6 +7,7 @@ import { Pricing } from "@/components/Pricing";
 import { ProblemCalculator } from "@/components/ProblemCalculator";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import { StarterServices } from "@/components/StarterServices";
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
       <SiteHeader />
       <main id="main">
         <Hero />
+        <StarterServices />
         <ProblemCalculator />
         <Automations />
         <HowItWorks />

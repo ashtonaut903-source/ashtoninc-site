@@ -178,6 +178,7 @@ img {
 .audit-grid,
 .calculator,
 .pricing-grid,
+.starter-grid,
 .loss-grid,
 .steps,
 .footer-grid {
@@ -384,6 +385,7 @@ h3 {
 .loss-grid article,
 .steps li,
 .price-card,
+.starter-card,
 .audit-card,
 .calculator {
   background: var(--white);
@@ -393,7 +395,8 @@ h3 {
 
 .loss-grid article,
 .steps li,
-.price-card {
+.price-card,
+.starter-card {
   padding: 22px;
   flex-direction: column;
   gap: 10px;
@@ -449,6 +452,7 @@ h3 {
 .fine-print,
 .plan-summary,
 .price-card li,
+.starter-card .setup,
 .steps p,
 .automation-list p,
 .site-footer p,
@@ -527,8 +531,39 @@ h3 {
   margin-bottom: 12px;
 }
 
-.pricing-grid {
+.pricing-grid,
+.starter-grid {
   align-items: stretch;
+}
+
+.starter-card {
+  display: flex;
+}
+
+.starter-price {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(1.35rem, 3.4vw, 1.7rem);
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.starter-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.starter-sample {
+  color: var(--copper-dark);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.starter-sample:hover {
+  color: var(--ink);
 }
 
 .price-card {
@@ -802,6 +837,7 @@ h3 {
   .loss-grid,
   .steps,
   .pricing-grid,
+  .starter-grid,
   .footer-grid {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -826,6 +862,7 @@ h3 {
 
 @media (max-width: 799px) {
   .hero-actions .btn,
+  .starter-actions .btn,
   .audit-card .btn,
   .confirm .btn,
   .leads-login-card .btn,
