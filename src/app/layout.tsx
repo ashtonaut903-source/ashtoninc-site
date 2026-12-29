@@ -15,9 +15,9 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "AshtonInc — Capture every missed call. Book more jobs.",
+  title: "AshtonInc — Websites and follow-up for local shops",
   description:
-    "AshtonInc helps HVAC, plumbing, and roofing companies recover revenue lost to missed calls, slow lead follow-up, no-shows, and forgotten Google reviews.",
+    "AshtonInc builds simple websites and follow-up for local businesses in Marshall and Longview, TX.",
   icons: {
     icon: "/favicon.svg",
   },

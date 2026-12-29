@@ -9,13 +9,13 @@ export function SiteFooter() {
             </span>
             AshtonInc
           </p>
-          <p>Automation for HVAC, plumbing, and roofing companies that cannot afford a missed call.</p>
+          <p>Simple websites and follow-up for local businesses in Marshall and Longview.</p>
         </div>
         <div className="footer-links">
-          <a href="#pricing">Pricing</a>
-          <a href="#how-it-works">How it works</a>
-          <a href="#faq">FAQ</a>
-          <a href="#audit">Book an audit</a>
+          <a href="#services">Services</a>
+          <a href="#prices">Prices</a>
+          <a href="#samples">Samples</a>
+          <a href="#contact">Contact</a>
         </div>
       </div>
     </footer>

@@ -1,18 +1,18 @@
 const STEPS = [
   {
-    step: "01",
-    title: "15-minute audit",
-    body: "We look at missed calls, lead response time, no-shows, and reviews, then show the jobs you are leaving on the table.",
+    step: "1",
+    title: "Tell us what you need",
+    body: "Send a short note. We will reply with a clear next step.",
   },
   {
-    step: "02",
-    title: "7-day setup",
-    body: "We connect your existing number and tools, write the messages in your voice, and test every path before launch.",
+    step: "2",
+    title: "See it before you pay",
+    body: "For a website, you get a free preview. For other work, we show the plan first.",
   },
   {
-    step: "03",
-    title: "Live and booking jobs",
-    body: "Missed calls, web leads, reminders, and review requests start running. You stay on the tools. The follow-up happens automatically.",
+    step: "3",
+    title: "We set it up",
+    body: "Once you say yes, we finish the work and keep it running.",
   },
 ];
 
@@ -22,7 +22,7 @@ export function HowItWorks() {
       <div className="wrap">
         <div className="section-head">
           <p className="eyebrow">How it works</p>
-          <h2>From audit to booked jobs in three steps.</h2>
+          <h2>Three simple steps</h2>
         </div>
         <ol className="steps">
           {STEPS.map((item) => (

@@ -3,7 +3,7 @@
   --paper-2: #e7e0d1;
   --ink: #141816;
   --ink-soft: #3c4540;
-  --muted: #66706a;
+  --muted: #3f4843;
   --line: #d5cdbe;
   --copper: #d4531a;
   --copper-dark: #b03f0e;
@@ -39,7 +39,8 @@ body {
     radial-gradient(1200px 500px at 10% -10%, rgba(212, 83, 26, 0.08), transparent 50%),
     var(--paper);
   font-family: var(--font-sans), "Segoe UI", sans-serif;
-  line-height: 1.55;
+  font-size: 18px;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -72,7 +73,7 @@ img {
 .skip-link {
   position: absolute;
   left: 16px;
-  top: -40px;
+  top: -80px;
   z-index: 20;
   background: var(--ink);
   color: var(--white);
@@ -127,9 +128,19 @@ img {
 .nav-desktop {
   display: none;
   margin-left: auto;
-  gap: 22px;
-  color: var(--ink-soft);
-  font-size: 0.95rem;
+  gap: 8px;
+  color: var(--ink);
+  font-size: 1.05rem;
+  font-weight: 650;
+}
+
+.nav-desktop a,
+.footer-links a,
+.logo {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 10px;
 }
 
 .nav-desktop a:hover,
@@ -165,7 +176,7 @@ img {
 
 .hero,
 .section {
-  padding: 64px 0;
+  padding: 80px 0;
   scroll-margin-top: calc(var(--header) + 12px);
 }
 
@@ -179,6 +190,7 @@ img {
 .calculator,
 .pricing-grid,
 .starter-grid,
+.sample-grid,
 .loss-grid,
 .steps,
 .footer-grid {
@@ -186,11 +198,15 @@ img {
   gap: 24px;
 }
 
+.hero-simple {
+  max-width: 40rem;
+}
+
 .eyebrow {
   color: var(--copper-dark);
-  font-size: 0.78rem;
+  font-size: 0.9rem;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
@@ -204,12 +220,12 @@ h3 {
 }
 
 h1 {
-  font-size: clamp(2.4rem, 7vw, 4.5rem);
+  font-size: clamp(2.1rem, 6vw, 3.4rem);
   margin: 14px 0 18px;
 }
 
 h2 {
-  font-size: clamp(1.9rem, 4vw, 3.1rem);
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
   margin: 10px 0 14px;
 }
 
@@ -218,9 +234,9 @@ h3 {
 }
 
 .lede {
-  color: var(--ink-soft);
-  font-size: 1.08rem;
-  max-width: 40rem;
+  color: var(--ink);
+  font-size: 1.125rem;
+  max-width: 36rem;
 }
 
 .hero-actions,
@@ -455,7 +471,6 @@ h3 {
 .starter-card .setup,
 .steps p,
 .automation-list p,
-.site-footer p,
 .faq-list p,
 .confirm p,
 .leads-page .lede {
@@ -538,6 +553,43 @@ h3 {
 
 .starter-card {
   display: flex;
+}
+
+.starter-card ul {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.starter-card li::before {
+  content: "▸ ";
+  color: var(--copper);
+}
+
+.sample-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 44px;
+  padding: 22px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.sample-card p {
+  color: var(--ink-soft);
+}
+
+.sample-card span {
+  margin-top: auto;
+  color: var(--copper-dark);
+  font-weight: 700;
+}
+
+.mobile-quote-bar {
+  display: none;
 }
 
 .starter-price {
@@ -684,6 +736,12 @@ h3 {
   background: var(--ink);
   color: #f4efe6;
   padding: 40px 0 calc(40px + env(safe-area-inset-bottom));
+}
+
+.site-footer p,
+.site-footer a,
+.site-footer .logo {
+  color: #f4efe6;
 }
 
 .footer-links {
@@ -838,6 +896,7 @@ h3 {
   .steps,
   .pricing-grid,
   .starter-grid,
+  .sample-grid,
   .footer-grid {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -861,14 +920,40 @@ h3 {
 }
 
 @media (max-width: 799px) {
+  body {
+    padding-bottom: calc(88px + env(safe-area-inset-bottom));
+  }
+
   .hero-actions .btn,
   .starter-actions .btn,
   .audit-card .btn,
   .confirm .btn,
   .leads-login-card .btn,
-  .leads-toolbar .btn {
+  .leads-toolbar .btn,
+  .mobile-quote-bar .btn {
     width: 100%;
   }
+
+  .mobile-quote-bar {
+    display: block;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 12;
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    background: rgba(243, 239, 230, 0.96);
+    border-top: 1px solid var(--line);
+  }
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--copper-dark);
+  outline-offset: 3px;
 }
 
 @media (max-width: 360px) {

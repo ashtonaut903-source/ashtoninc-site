@@ -3,12 +3,10 @@
 import { useState } from "react";
 
 const LINKS = [
-  { href: "#starter-services", label: "Starter" },
-  { href: "#problem", label: "The leak" },
-  { href: "#automations", label: "Automations" },
-  { href: "#pricing", label: "Pricing" },
-  { href: "#how-it-works", label: "How it works" },
-  { href: "#faq", label: "FAQ" },
+  { href: "#services", label: "Services" },
+  { href: "#prices", label: "Prices" },
+  { href: "#samples", label: "Samples" },
+  { href: "#contact", label: "Contact" },
 ];
 
 export function SiteHeader() {
@@ -30,8 +28,8 @@ export function SiteHeader() {
             </a>
           ))}
         </nav>
-        <a className="btn btn-primary header-cta" href="#audit">
-          Book a Free Automation Audit
+        <a className="btn btn-primary header-cta" href="#contact">
+          Get a Free Quote
         </a>
         <button
           className="menu-toggle"
@@ -51,8 +49,8 @@ export function SiteHeader() {
               {link.label}
             </a>
           ))}
-          <a className="btn btn-primary" href="#audit" onClick={() => setOpen(false)}>
-            Book a Free Automation Audit
+          <a className="btn btn-primary" href="#contact" onClick={() => setOpen(false)}>
+            Get a Free Quote
           </a>
         </nav>
       ) : null}
