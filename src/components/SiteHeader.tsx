@@ -3,6 +3,7 @@
 import { useState } from "react";
 
 const LINKS = [
+  { href: "#starter-services", label: "Starter" },
   { href: "#problem", label: "The leak" },
   { href: "#automations", label: "Automations" },
   { href: "#pricing", label: "Pricing" },
