@@ -1,10 +1,9 @@
 import { AuditForm } from "@/components/AuditForm";
-import { Automations } from "@/components/Automations";
-import { Faq } from "@/components/Faq";
 import { Hero } from "@/components/Hero";
 import { HowItWorks } from "@/components/HowItWorks";
+import { MobileQuoteBar } from "@/components/MobileQuoteBar";
 import { Pricing } from "@/components/Pricing";
-import { ProblemCalculator } from "@/components/ProblemCalculator";
+import { Samples } from "@/components/Samples";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { StarterServices } from "@/components/StarterServices";
@@ -19,14 +18,13 @@ export default function Home() {
       <main id="main">
         <Hero />
         <StarterServices />
-        <ProblemCalculator />
-        <Automations />
         <HowItWorks />
+        <Samples />
         <Pricing />
         <AuditForm />
-        <Faq />
       </main>
       <SiteFooter />
+      <MobileQuoteBar />
     </>
   );
 }

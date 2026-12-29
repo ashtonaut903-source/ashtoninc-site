@@ -4,19 +4,19 @@ const PLANS = [
     price: "$1,500",
     setup: "$500 setup",
     featured: false,
-    summary: "Stop losing the calls and web leads you already paid to generate.",
-    features: ["Missed-call text-back", "Instant web-lead follow-up"],
+    summary: "Stop losing calls and web leads.",
+    features: ["Missed-call text-back", "Fast follow-up on web leads"],
   },
   {
     name: "Growth",
     price: "$2,200",
     setup: "$750 setup",
     featured: true,
-    summary: "Rescue the lead, keep the appointment, and turn finished jobs into reviews.",
+    summary: "Keep the job and ask for reviews.",
     features: [
       "Everything in Lead Rescue",
-      "Automated appointment reminders",
-      "Google review engine",
+      "Appointment reminders",
+      "Google review requests",
     ],
   },
   {
@@ -24,10 +24,10 @@ const PLANS = [
     price: "$3,000",
     setup: "$1,000 setup",
     featured: false,
-    summary: "The full follow-up desk, including collections and the systems you already run.",
+    summary: "Follow-up for the whole office.",
     features: [
       "All 5 automations",
-      "Custom CRM and dispatch integrations",
+      "Works with your current tools",
       "Priority support",
     ],
   },
@@ -35,12 +35,12 @@ const PLANS = [
 
 export function Pricing() {
   return (
-    <section className="section section-alt" id="pricing">
+    <section className="section" id="prices">
       <div className="wrap">
         <div className="section-head">
-          <p className="eyebrow">Pricing</p>
-          <h2>Pick the coverage that matches how many jobs you are leaking.</h2>
-          <p className="lede">Month-to-month after setup. No long-term lock-in.</p>
+          <p className="eyebrow">Prices</p>
+          <h2>Contractor packages</h2>
+          <p className="lede">Monthly plans for HVAC, plumbing, and roofing shops. Setup is one time.</p>
         </div>
         <div className="pricing-grid">
           {PLANS.map((plan) => (
@@ -58,8 +58,8 @@ export function Pricing() {
                   <li key={feature}>{feature}</li>
                 ))}
               </ul>
-              <a className={plan.featured ? "btn btn-primary" : "btn btn-secondary"} href="#audit">
-                Book a Free Automation Audit
+              <a className={plan.featured ? "btn btn-primary" : "btn btn-secondary"} href="#contact">
+                Get a Free Quote
               </a>
             </article>
           ))}

@@ -47,19 +47,18 @@ export function AuditForm() {
   }
 
   return (
-    <section className="section" id="audit">
+    <section className="section section-alt" id="contact">
       <div className="wrap audit-grid">
         <div>
-          <p className="eyebrow">Free automation audit</p>
-          <h2>See how many jobs you can recover in the next 30 days.</h2>
+          <p className="eyebrow">Contact</p>
+          <h2>Get a free quote</h2>
           <p className="lede">
-            Tell us how the phones and follow-up work today. We will map the missed-call leak and
-            recommend the package that fits your shop.
+            Tell us about your business. We will reply with a simple next step.
           </p>
           <ul className="audit-points">
-            <li>15 minutes. No pitch deck.</li>
-            <li>Works with your current number and CRM.</li>
-            <li>You leave with a clear setup plan.</li>
+            <li>No cost to ask.</li>
+            <li>Website previews are free.</li>
+            <li>We keep the reply short and clear.</li>
           </ul>
         </div>
         <div className="audit-card">
@@ -123,7 +122,7 @@ export function AuditForm() {
                 </p>
               ) : null}
               <button className="btn btn-primary" type="submit" disabled={status === "submitting"}>
-                {status === "submitting" ? "Sending…" : "Book a Free Automation Audit"}
+                {status === "submitting" ? "Sending…" : "Get a Free Quote"}
               </button>
             </form>
           )}
