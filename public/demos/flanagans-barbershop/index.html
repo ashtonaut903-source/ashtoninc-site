@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Flanagan's Barbershop &amp; Hair Braiding | Marshall, TX</title>
+<meta name="description" content="Barbering, locs and hair braiding at 1103 University Ave, Marshall, TX. Rated 4.9 stars. Call (903) 471-2457.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0E1B2C; --navy-2:#16283F; --ink:#0B1420;
+    --red:#C8102E; --blue:#1F4FA3;
+    --cream:#F5F1E8; --cream-2:#EBE5D8; --paper:#FBFAF6;
+    --gold:#C9A24D; --muted:#5C6675; --line:#DDD6C7;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Manrope",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Bebas Neue","Arial Narrow",Impact,sans-serif;letter-spacing:.02em;line-height:.98;margin:0 0 .4em;font-weight:400}
+  .wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;padding:.95em 1.5em;border-radius:6px;font-weight:800;text-decoration:none;border:2px solid transparent;text-transform:uppercase;letter-spacing:.06em;font-size:.92rem;transition:transform .15s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-red{background:var(--red);color:#fff;box-shadow:0 12px 26px -14px rgba(200,16,46,.9)}
+  .btn-outline{border-color:rgba(245,241,232,.5);color:var(--cream)}
+  .btn-navy{background:var(--navy);color:var(--cream)}
+  .eyebrow{display:inline-flex;align-items:center;gap:.6em;font-weight:800;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+  .eyebrow::before{content:"";width:28px;height:3px;background:var(--red)}
+
+  /* barber pole stripe */
+  .stripe{height:8px;background:repeating-linear-gradient(115deg,var(--red) 0 18px,#fff 18px 36px,var(--blue) 36px 54px,#fff 54px 72px)}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(14,27,44,.96);backdrop-filter:blur(10px);color:var(--cream)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand .pole{width:18px;height:42px;border-radius:9px;border:2px solid #fff;background:repeating-linear-gradient(115deg,var(--red) 0 6px,#fff 6px 12px,var(--blue) 12px 18px,#fff 18px 24px);flex:none}
+  .brand .name{font-family:"Bebas Neue",sans-serif;font-size:1.55rem;letter-spacing:.04em;line-height:1}
+  .brand .sub{display:block;font-family:"Manrope",sans-serif;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:800}
+  .navlinks{display:none;gap:26px;font-weight:700;font-size:.92rem;text-transform:uppercase;letter-spacing:.08em}
+  .navlinks a{text-decoration:none;opacity:.88}
+  .navlinks a:hover{opacity:1;color:var(--gold)}
+  .nav .btn{padding:.65em 1.05em;font-size:.82rem}
+
+  .hero{position:relative;background:var(--navy);color:var(--cream);overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(55% 60% at 90% 10%, rgba(31,79,163,.45), transparent 60%),
+    radial-gradient(45% 50% at 0% 100%, rgba(200,16,46,.30), transparent 60%);}
+  .hero::after{content:"";position:absolute;inset:0;opacity:.06;background-image:linear-gradient(rgba(255,255,255,.6) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.6) 1px,transparent 1px);background-size:48px 48px}
+  .hero-grid{position:relative;z-index:1;display:grid;gap:40px;padding:60px 0 70px;align-items:center}
+  .hero h1{font-size:clamp(3.4rem,11vw,6.6rem);margin-top:.25em}
+  .hero h1 span{color:var(--gold)}
+  .hero p.lead{font-size:1.12rem;max-width:34em;color:#D9DEE7;margin:0 0 28px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .chip{padding:.45em .9em;border-radius:4px;background:rgba(245,241,232,.07);border:1px solid rgba(201,162,77,.45);font-weight:700;font-size:.88rem}
+
+  .pole-art{justify-self:center;position:relative;width:220px;height:380px;display:grid;place-items:center}
+  .pole-art .cap{position:absolute;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:18px;background:linear-gradient(#f4f4f4,#b9bdc4);box-shadow:0 6px 14px rgba(0,0,0,.35)}
+  .pole-art .cap.top{top:0}
+  .pole-art .cap.bot{bottom:0}
+  .pole-art .glass{position:absolute;top:26px;bottom:26px;width:92px;border-radius:46px;overflow:hidden;border:3px solid #d7dbe0;background:#fff;box-shadow:inset -14px 0 24px rgba(0,0,0,.18), inset 12px 0 18px rgba(255,255,255,.7), 0 20px 50px rgba(0,0,0,.45)}
+  .pole-art .glass::before{content:"";position:absolute;inset:-60px 0;background:repeating-linear-gradient(115deg,var(--red) 0 22px,#fff 22px 44px,var(--blue) 44px 66px,#fff 66px 88px)}
+  .pole-art .badge{position:absolute;right:-26px;bottom:54px;background:var(--cream);color:var(--navy);border-radius:50%;width:104px;height:104px;display:grid;place-items:center;text-align:center;font-weight:800;box-shadow:0 14px 30px rgba(0,0,0,.4);border:3px solid var(--gold);line-height:1.1}
+  .pole-art .badge b{font-family:"Bebas Neue",sans-serif;font-size:2.1rem;display:block;color:var(--red)}
+  .pole-art .badge small{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase}
+
+  section{padding:72px 0}
+  .sec-head{max-width:660px;margin-bottom:36px}
+  .sec-head h2{font-size:clamp(2.6rem,6vw,4rem)}
+  .sec-head p{color:var(--muted);margin:0;font-size:1.05rem}
+
+  .services{background:var(--cream)}
+  .sgrid{display:grid;gap:16px}
+  .svc{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:26px;position:relative;overflow:hidden}
+  .svc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:repeating-linear-gradient(180deg,var(--red) 0 14px,#fff 14px 20px,var(--blue) 20px 34px,#fff 34px 40px)}
+  .svc .num{font-family:"Bebas Neue",sans-serif;font-size:2.4rem;color:var(--gold);line-height:1}
+  .svc h3{font-size:1.9rem;margin:.2em 0 .25em}
+  .svc p{margin:0;color:var(--muted)}
+
+  .about{background:var(--navy);color:var(--cream)}
+  .about-grid{display:grid;gap:30px;align-items:center}
+  .about h2{font-size:clamp(2.6rem,6vw,4rem)}
+  .about p{color:#D9DEE7;font-size:1.08rem}
+  .about .eyebrow{color:var(--gold)}
+  .about .eyebrow::before{background:var(--gold)}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .stat{border:1px solid rgba(201,162,77,.4);border-radius:10px;padding:20px;background:rgba(245,241,232,.04)}
+  .stat b{display:block;font-family:"Bebas Neue",sans-serif;font-size:2.6rem;color:var(--gold);line-height:1}
+  .stat span{font-size:.9rem;color:#D9DEE7;font-weight:700}
+
+  .reviews{background:var(--paper)}
+  .rating{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:4px;padding:.45em 1em;font-weight:800;margin-bottom:22px;background:var(--cream)}
+  .stars{color:var(--red);letter-spacing:.08em}
+  .rgrid{display:grid;gap:16px}
+  figure.review{margin:0;background:var(--cream);border-radius:10px;padding:26px;border:1px solid var(--line);display:flex;flex-direction:column;gap:14px;position:relative}
+  figure.review::before{content:"\201C";font-family:Georgia,serif;font-size:4.5rem;line-height:1;color:var(--gold);position:absolute;top:8px;right:18px;opacity:.55}
+  figure.review blockquote{margin:0;font-size:1.08rem;font-weight:600;color:var(--navy);position:relative}
+  figure.review figcaption{font-weight:800;color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.08em}
+
+  .visit-grid{display:grid;gap:20px}
+  .panel{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:26px}
+  .panel h3{font-size:2rem}
+  table.hours{width:100%;border-collapse:collapse}
+  table.hours td{padding:.62em 0;border-bottom:1px dashed var(--line);font-weight:700}
+  table.hours td:last-child{text-align:right;color:var(--navy-2)}
+  table.hours tr.closed td:last-child{color:var(--red)}
+  table.hours tr:last-child td{border-bottom:0}
+  .addr{font-size:1.1rem;font-weight:800;margin:0 0 6px}
+  .map{border-radius:8px;overflow:hidden;border:1px solid var(--line);margin-top:16px;background:var(--cream)}
+  .map iframe{width:100%;height:280px;border:0;display:block;filter:grayscale(.15)}
+  .contact-list{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+  .contact-list a{font-weight:800;text-decoration:none;color:var(--red)}
+  .note{margin-top:16px;font-size:.9rem;color:var(--muted)}
+
+  form{display:grid;gap:14px}
+  label{font-weight:800;font-size:.9rem;display:grid;gap:6px}
+  input,select,textarea{font:inherit;padding:.85em 1em;border-radius:6px;border:1.5px solid var(--line);background:#fff;color:var(--ink);width:100%}
+  input:focus,select:focus,textarea:focus{outline:3px solid rgba(31,79,163,.25);border-color:var(--blue)}
+  textarea{min-height:120px;resize:vertical}
+  .form-note{font-size:.85rem;color:var(--muted);margin:0}
+
+  footer{background:var(--navy);color:#C9D0DB;padding:40px 0 100px}
+  footer .fgrid{display:grid;gap:16px}
+  footer .brand{color:var(--cream)}
+  footer a{color:var(--gold)}
+  .demo{margin-top:14px;font-size:.8rem;opacity:.7}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,250,246,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;gap:10px}
+  .callbar .btn{flex:1;padding:.85em .6em}
+
+  @media (min-width:760px){
+    .navlinks{display:flex}
+    .hero-grid{grid-template-columns:1.3fr .8fr;padding:90px 0 100px}
+    .sgrid{grid-template-columns:repeat(3,1fr)}
+    .about-grid{grid-template-columns:1.2fr .9fr}
+    .rgrid{grid-template-columns:repeat(3,1fr)}
+    .visit-grid{grid-template-columns:1fr 1fr}
+    .visit-grid .contact{grid-column:1 / -1}
+    footer{padding-bottom:40px}
+    .callbar{display:none}
+  }
+  @media (min-width:1000px){
+    .visit-grid{grid-template-columns:1fr 1.1fr 1.1fr}
+    .visit-grid .contact{grid-column:auto}
+  }
+
+  /* mobile header fixes */
+  .nav .btn{white-space:nowrap}
+  .brand{white-space:nowrap}
+  @media (max-width:480px){
+    .nav{gap:10px}
+    .nav .btn{padding:.6em .85em;font-size:.8rem}
+    .brand{font-size:1.08rem}
+    .brand .name{font-size:1.3rem}
+  }
+
+  @media (max-width:600px){
+    header .nav > .btn{display:none}
+    .brand .sub{font-size:.6rem;letter-spacing:.16em}
+  }
+  .callbar .btn{white-space:nowrap;font-size:.9rem}
+@media (max-width:480px){.hero .eyebrow{font-size:.7rem;letter-spacing:.12em;gap:.5em}}
+</style>
+</head>
+<body>
+<div class="stripe" aria-hidden="true"></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Flanagan's Barbershop home">
+      <span class="pole" aria-hidden="true"></span>
+      <span class="name">Flanagan's<span class="sub">Barbershop &amp; Hair Braiding</span></span>
+    </a>
+    <nav class="navlinks" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Hours &amp; Location</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-red" href="tel:+19034712457">Call (903) 471-2457</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="color:var(--gold)"><span>Marshall, Texas · On University Ave</span></span>
+        <h1>Clean cuts.<br>Classic shop.<br><span>Flanagan's.</span></h1>
+        <p class="lead">Traditional barbering, locs and hair braiding under one roof at 1103 University Ave. Doors open early, and the conversation is always good.</p>
+        <div class="cta-row">
+          <a class="btn btn-red" href="tel:+19034712457">Call the Shop</a>
+          <a class="btn btn-outline" href="#visit">Hours &amp; Directions</a>
+        </div>
+        <div class="chips">
+          <span class="chip">★ 4.9 on Google</span>
+          <span class="chip">Opens as early as 7 AM</span>
+          <span class="chip">Located in Wiley University</span>
+        </div>
+      </div>
+      <div class="pole-art" aria-hidden="true">
+        <div class="cap top"></div>
+        <div class="glass"></div>
+        <div class="cap bot"></div>
+        <div class="badge"><div><b>4.9★</b><small>Google rating</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Services</span>
+        <h2>In the chair at Flanagan's</h2>
+        <p>Barbering and braiding for the neighborhood. Call the shop with questions about a specific style.</p>
+      </div>
+      <div class="sgrid">
+        <article class="svc"><div class="num">01</div><h3>Haircuts</h3><p>Classic and modern cuts from a barber customers call out by name for his cutting skills.</p></article>
+        <article class="svc"><div class="num">02</div><h3>Fades &amp; Line-ups</h3><p>Sharp fades and clean line-ups for a fresh, finished look.</p></article>
+        <article class="svc"><div class="num">03</div><h3>Beard Trims</h3><p>Beard trims to keep the whole look clean and professional.</p></article>
+        <article class="svc"><div class="num">04</div><h3>Locs</h3><p>Loc services alongside traditional barbering.</p></article>
+        <article class="svc"><div class="num">05</div><h3>Hair Braiding</h3><p>Hair braiding under the same roof as the barbershop.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="wrap about-grid">
+      <div>
+        <span class="eyebrow">The Shop</span>
+        <h2>A neighborhood barbershop with a name people trust</h2>
+        <p>Flanagan's pairs traditional barbering with locs and hair braiding. Look for the striped barber pole beside the white front door of the blue-sided building with the brick lower wall on University Ave.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>4.9★</b><span>Google rating</span></div>
+        <div class="stat"><b>7 AM</b><span>Early opening on Fridays &amp; Saturdays</span></div>
+        <div class="stat"><b>Tony</b><span>Barber praised by name in reviews</span></div>
+        <div class="stat"><b>Wiley</b><span>Located in Wiley University</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Reviews</span>
+        <h2>From the customers' chairs</h2>
+      </div>
+      <div class="rating"><span class="stars">★★★★★</span> 4.9 stars on Google</div>
+      <div class="rgrid">
+        <figure class="review"><blockquote>Flanagan's is the place to go for a good haircut...clean environment, professional, with good conversation.</blockquote><figcaption>Patrice Jernegons · Google review</figcaption></figure>
+        <figure class="review"><blockquote>Very friendly service and atmosphere. I took my 5 year old grand baby and he was so relaxed there. Which is always a plus.</blockquote><figcaption>Google review</figcaption></figure>
+        <figure class="review"><blockquote>Tony is great. Its wonderful how he allows the Flanagan name to continue.</blockquote><figcaption>Google review</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" style="background:var(--cream)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Visit</span>
+        <h2>Hours, location &amp; contact</h2>
+      </div>
+      <div class="visit-grid">
+        <div class="panel">
+          <h3>Hours</h3>
+          <table class="hours">
+            <tr class="closed"><td>Monday</td><td>Closed</td></tr>
+            <tr><td>Tuesday</td><td>7:30 AM – 5 PM</td></tr>
+            <tr><td>Wednesday</td><td>7:30 AM – 5 PM</td></tr>
+            <tr><td>Thursday</td><td>7:45 AM – 6 PM</td></tr>
+            <tr><td>Friday</td><td>7 AM – 6 PM</td></tr>
+            <tr><td>Saturday</td><td>7 AM – 4 PM</td></tr>
+            <tr class="closed"><td>Sunday</td><td>Closed</td></tr>
+          </table>
+        </div>
+        <div class="panel">
+          <h3>Find us</h3>
+          <p class="addr">1103 University Ave<br>Marshall, TX 75670</p>
+          <p style="margin:0;color:var(--muted);font-weight:700">Located in Wiley University</p>
+          <ul class="contact-list">
+            <li><a href="tel:+19034712457">(903) 471-2457</a></li>
+            <li><a href="https://www.facebook.com/people/Flanagans-Barber-Shop/100063586592000/" rel="noopener">Facebook: Flanagan's Barber Shop</a></li>
+          </ul>
+          <div class="map">
+            <iframe title="Map to Flanagan's Barbershop" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=1103%20University%20Ave%2C%20Marshall%2C%20TX%2075670&output=embed"></iframe>
+          </div>
+          <p style="margin:14px 0 0"><a class="btn btn-navy" href="https://www.google.com/maps/dir/?api=1&destination=1103+University+Ave,+Marshall,+TX+75670" rel="noopener">Get Directions</a></p>
+        </div>
+        <div class="panel contact" id="contact">
+          <h3>Request a time</h3>
+          <form onsubmit="event.preventDefault(); this.querySelector('.form-note').textContent='Thanks! This demo form is not connected yet. Please call (903) 471-2457.';">
+            <label>Name<input type="text" name="name" autocomplete="name" placeholder="Your name"></label>
+            <label>Phone<input type="tel" name="phone" autocomplete="tel" placeholder="(903) 555-0123"></label>
+            <label>Service
+              <select name="service"><option>Haircut</option><option>Fade &amp; line-up</option><option>Beard trim</option><option>Locs</option><option>Hair braiding</option></select>
+            </label>
+            <label>Message<textarea name="message" placeholder="Preferred day or anything we should know"></textarea></label>
+            <button class="btn btn-red" type="submit">Send Request</button>
+            <p class="form-note">Prefer to talk? Call <a href="tel:+19034712457">(903) 471-2457</a>.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="stripe" aria-hidden="true"></div>
+<footer>
+  <div class="wrap fgrid">
+    <a class="brand" href="#top">
+      <span class="pole" aria-hidden="true"></span>
+      <span class="name">Flanagan's<span class="sub">Barbershop &amp; Hair Braiding</span></span>
+    </a>
+    <div>1103 University Ave, Marshall, TX 75670 · <a href="tel:+19034712457">(903) 471-2457</a></div>
+    <div class="demo">Demo built by AshtonInc</div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-red" href="tel:+19034712457">Call the Shop</a>
+  <a class="btn btn-navy" href="#visit">Hours</a>
+</div>
+</body>
+</html>

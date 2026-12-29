@@ -666,7 +666,86 @@ h3 {
   font-size: clamp(2rem, 4vw, 3rem);
 }
 
+.leads-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.leads-login-card,
+.lead-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.leads-login-card {
+  display: grid;
+  gap: 14px;
+  width: min(420px, 100%);
+  margin-top: 24px;
+  padding: 22px;
+}
+
+.leads-login-card label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.leads-login-card input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 16px;
+}
+
+.leads-cards {
+  display: grid;
+  gap: 14px;
+  margin-top: 24px;
+  list-style: none;
+}
+
+.lead-card {
+  padding: 18px;
+}
+
+.lead-card h2 {
+  font-size: 1.4rem;
+  margin: 6px 0 14px;
+}
+
+.lead-when {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.lead-card dl {
+  display: grid;
+  gap: 10px;
+}
+
+.lead-card dl div {
+  display: grid;
+  gap: 2px;
+}
+
+.lead-card dt {
+  color: var(--muted);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .leads-table-wrap {
+  display: none;
   overflow-x: auto;
   margin-top: 24px;
   background: var(--white);
@@ -735,12 +814,22 @@ h3 {
   .calculator {
     padding: 28px;
   }
+
+  .leads-cards {
+    display: none;
+  }
+
+  .leads-table-wrap {
+    display: block;
+  }
 }
 
 @media (max-width: 799px) {
   .hero-actions .btn,
   .audit-card .btn,
-  .confirm .btn {
+  .confirm .btn,
+  .leads-login-card .btn,
+  .leads-toolbar .btn {
     width: 100%;
   }
 }

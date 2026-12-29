@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Laura's Marshall Barber Shop | Marshall, TX</title>
+<meta name="description" content="Come see Ms. Laura at the friendliest barber shop in East Texas. Men, women, and children of all ages. 309 E Austin St, Marshall, TX. Call (903) 926-4014.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --plum:#4A2545; --plum-2:#63345C; --rose:#C76B8A; --blush:#F8E7EC;
+    --cream:#FFF9F6; --ivory:#FBF1EA; --gold:#C9A227;
+    --ink:#2E1A2B; --muted:#745E6E; --line:#EBD8DE;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Karla",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;margin:0 0 .45em}
+  .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;padding:.95em 1.5em;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid transparent;transition:transform .15s ease;font-size:1rem}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-rose{background:var(--rose);color:#fff;box-shadow:0 12px 26px -14px rgba(199,107,138,.95)}
+  .btn-outline{border-color:rgba(255,249,246,.55);color:var(--cream)}
+  .btn-plum{background:var(--plum);color:var(--cream)}
+  .eyebrow{display:inline-flex;align-items:center;gap:.6em;font-weight:800;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose)}
+  .eyebrow::before,.eyebrow::after{content:"✦";font-size:.8em;color:var(--gold)}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(255,249,246,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--plum)}
+  .brand .mono{width:42px;height:42px;border-radius:50%;background:var(--plum);color:var(--blush);display:grid;place-items:center;font-family:"DM Serif Display",serif;font-size:1.35rem;border:2px solid var(--gold);flex:none}
+  .brand .name{font-family:"DM Serif Display",serif;font-size:1.3rem;line-height:1.05}
+  .brand .sub{display:block;font-family:"Karla",sans-serif;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);font-weight:800}
+  .navlinks{display:none;gap:26px;font-weight:700;font-size:.95rem}
+  .navlinks a{text-decoration:none;color:var(--plum)}
+  .navlinks a:hover{color:var(--rose)}
+  .nav .btn{padding:.65em 1.1em;font-size:.92rem}
+
+  .hero{position:relative;background:var(--plum);color:var(--cream);overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(50% 60% at 85% 15%, rgba(199,107,138,.45), transparent 60%),
+    radial-gradient(40% 50% at 5% 95%, rgba(201,162,39,.22), transparent 60%);}
+  .hero-grid{position:relative;z-index:1;display:grid;gap:40px;padding:60px 0 70px;align-items:center}
+  .hero .eyebrow{color:#F3C9D6}
+  .hero h1{font-size:clamp(2.7rem,8vw,5rem);margin-top:.3em}
+  .hero h1 em{font-style:italic;color:#F3C9D6}
+  .hero p.lead{font-size:1.14rem;max-width:33em;color:#F1E2E8;margin:0 0 28px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .chip{padding:.45em .95em;border-radius:999px;background:rgba(255,249,246,.08);border:1px solid rgba(243,201,214,.4);font-weight:700;font-size:.9rem}
+
+  .portrait{justify-self:center;width:min(340px,100%);aspect-ratio:4/5;border-radius:200px 200px 28px 28px;position:relative;overflow:hidden;background:linear-gradient(165deg,#F8E7EC 0%,#E9B9C8 45%,#C76B8A 100%);box-shadow:0 30px 60px -30px rgba(0,0,0,.6);border:6px solid rgba(255,249,246,.18)}
+  .portrait::before{content:"";position:absolute;inset:14px;border-radius:190px 190px 20px 20px;border:1.5px solid rgba(74,37,69,.35)}
+  .portrait .big{position:absolute;inset:0;display:grid;place-items:center;font-family:"DM Serif Display",serif;font-size:9rem;color:var(--plum);opacity:.9;padding-bottom:40px}
+  .portrait .cap{position:absolute;left:0;right:0;bottom:0;padding:22px 20px 26px;text-align:center;background:linear-gradient(transparent,rgba(74,37,69,.85));color:var(--cream)}
+  .portrait .cap b{display:block;font-family:"DM Serif Display",serif;font-size:1.5rem;font-weight:400}
+  .portrait .cap span{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:#F3C9D6}
+  .portrait .scissors{position:absolute;top:26px;right:26px;width:44px;height:44px;opacity:.8}
+
+  section{padding:72px 0}
+  .sec-head{max-width:660px;margin-bottom:36px}
+  .sec-head h2{font-size:clamp(2.2rem,5vw,3.3rem)}
+  .sec-head p{color:var(--muted);margin:0;font-size:1.06rem}
+
+  .services{background:var(--ivory)}
+  .sgrid{display:grid;gap:16px}
+  .svc{background:var(--cream);border:1px solid var(--line);border-radius:24px;padding:28px;text-align:left}
+  .svc .ico{width:54px;height:54px;border-radius:50%;background:var(--blush);display:grid;place-items:center;margin-bottom:16px}
+  .svc .ico svg{width:28px;height:28px}
+  .svc h3{font-size:1.6rem;color:var(--plum)}
+  .svc p{margin:0;color:var(--muted)}
+  .who{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-weight:800;color:var(--plum)}
+  .who span{padding:.45em 1em;border-radius:999px;background:#fff;border:1px solid var(--line)}
+
+  .reviews{background:var(--cream)}
+  .rating{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:999px;padding:.45em 1em;font-weight:800;margin-bottom:22px;background:var(--blush);color:var(--plum)}
+  .stars{color:var(--gold);letter-spacing:.08em}
+  .rgrid{display:grid;gap:16px}
+  figure.review{margin:0;background:#fff;border-radius:24px;padding:28px;border:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+  figure.review blockquote{margin:0;font-family:"DM Serif Display",serif;font-size:1.35rem;line-height:1.35;color:var(--plum)}
+  figure.review figcaption{font-weight:800;color:var(--muted);font-size:.88rem}
+
+  .visit{background:var(--blush)}
+  .visit-grid{display:grid;gap:20px}
+  .panel{background:var(--cream);border:1px solid var(--line);border-radius:24px;padding:28px}
+  .panel h3{font-size:1.8rem;color:var(--plum)}
+  table.hours{width:100%;border-collapse:collapse}
+  table.hours td{padding:.62em 0;border-bottom:1px dashed #E3CBD3;font-weight:700}
+  table.hours td:last-child{text-align:right;color:var(--plum-2)}
+  table.hours tr.closed td:last-child{color:var(--rose)}
+  table.hours tr:last-child td{border-bottom:0}
+  .addr{font-size:1.1rem;font-weight:800;margin:0 0 6px}
+  .map{border-radius:16px;overflow:hidden;border:1px solid var(--line);margin-top:16px;background:var(--ivory)}
+  .map iframe{width:100%;height:280px;border:0;display:block}
+  .contact-list{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+  .contact-list a{font-weight:800;text-decoration:none;color:var(--plum-2)}
+  .note{margin-top:16px;font-size:.9rem;color:var(--muted)}
+
+  form{display:grid;gap:14px}
+  label{font-weight:800;font-size:.9rem;display:grid;gap:6px}
+  input,select,textarea{font:inherit;padding:.85em 1em;border-radius:14px;border:1.5px solid var(--line);background:#fff;color:var(--ink);width:100%}
+  input:focus,select:focus,textarea:focus{outline:3px solid rgba(199,107,138,.3);border-color:var(--rose)}
+  textarea{min-height:120px;resize:vertical}
+  .form-note{font-size:.85rem;color:var(--muted);margin:0}
+
+  footer{background:var(--plum);color:#EBD9E2;padding:40px 0 100px}
+  footer .fgrid{display:grid;gap:16px}
+  footer .brand{color:var(--cream)}
+  footer .brand .mono{background:var(--cream);color:var(--plum)}
+  footer a{color:#F3C9D6}
+  .demo{margin-top:14px;font-size:.8rem;opacity:.7}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,249,246,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;gap:10px}
+  .callbar .btn{flex:1;padding:.85em .6em}
+
+  @media (min-width:760px){
+    .navlinks{display:flex}
+    .hero-grid{grid-template-columns:1.25fr .8fr;padding:90px 0 100px}
+    .sgrid{grid-template-columns:repeat(3,1fr)}
+    .rgrid{grid-template-columns:repeat(3,1fr)}
+    .visit-grid{grid-template-columns:1fr 1fr}
+    .visit-grid .contact{grid-column:1 / -1}
+    footer{padding-bottom:40px}
+    .callbar{display:none}
+  }
+  @media (min-width:1000px){
+    .visit-grid{grid-template-columns:1fr 1.1fr 1.1fr}
+    .visit-grid .contact{grid-column:auto}
+  }
+
+  /* mobile header fixes */
+  .nav .btn{white-space:nowrap}
+  .brand{white-space:nowrap}
+  @media (max-width:480px){
+    .nav{gap:10px}
+    .nav .btn{padding:.6em .85em;font-size:.8rem}
+    .brand{font-size:1.08rem}
+    .brand .name{font-size:1.3rem}
+  }
+
+  @media (max-width:600px){
+    header .nav > .btn{display:none}
+    .brand .sub{font-size:.6rem;letter-spacing:.16em}
+  }
+  .callbar .btn{white-space:nowrap;font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Laura's Marshall Barber Shop home">
+      <span class="mono" aria-hidden="true">L</span>
+      <span class="name">Laura's<span class="sub">Marshall Barber Shop</span></span>
+    </a>
+    <nav class="navlinks" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Hours &amp; Location</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-rose" href="tel:+19039264014">Call (903) 926-4014</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Downtown Marshall, Texas</span>
+        <h1>Come see Ms. Laura at the <em>friendliest barber shop</em> in East Texas.</h1>
+        <p class="lead">A real barber shop with great haircuts and engaging conversation, for men, women, and children of all ages.</p>
+        <div class="cta-row">
+          <a class="btn btn-rose" href="tel:+19039264014">Call (903) 926-4014</a>
+          <a class="btn btn-outline" href="#visit">Hours &amp; Directions</a>
+        </div>
+        <div class="chips">
+          <span class="chip">★ 5.0 on Google</span>
+          <span class="chip">Weekdays 8 AM – 5 PM</span>
+          <span class="chip">309 E Austin St</span>
+        </div>
+      </div>
+      <div class="portrait" aria-hidden="true">
+        <svg class="scissors" viewBox="0 0 64 64"><circle cx="18" cy="46" r="9" fill="none" stroke="#4A2545" stroke-width="4"/><circle cx="46" cy="46" r="9" fill="none" stroke="#4A2545" stroke-width="4"/><path d="M24 40 48 8M40 40 16 8" stroke="#4A2545" stroke-width="4" stroke-linecap="round"/></svg>
+        <div class="big">L</div>
+        <div class="cap"><b>Ms. Laura</b><span>Marshall Barber Shop</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Services</span>
+        <h2>A classic barber's chair in downtown Marshall</h2>
+        <p>Straightforward barbering in a shop with a classic black barber chair beside an old wooden dresser.</p>
+      </div>
+      <div class="sgrid">
+        <article class="svc"><div class="ico"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="18" cy="46" r="9" fill="none" stroke="#4A2545" stroke-width="4"/><circle cx="46" cy="46" r="9" fill="none" stroke="#4A2545" stroke-width="4"/><path d="M24 40 48 8M40 40 16 8" stroke="#4A2545" stroke-width="4" stroke-linecap="round"/></svg></div><h3>Haircuts</h3><p>Great haircuts for the whole family, with Laura listening to exactly what you want.</p></article>
+        <article class="svc"><div class="ico"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="26" y="6" width="12" height="40" rx="3" fill="#4A2545"/><path d="M26 14h12M26 22h12M26 30h12M26 38h12" stroke="#F8E7EC" stroke-width="2"/><path d="M22 46h20l-3 12H25z" fill="#C76B8A"/></svg></div><h3>Fades &amp; Line-ups</h3><p>Clean fades and sharp line-ups for a neat, finished look.</p></article>
+        <article class="svc"><div class="ico"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 18c6 4 12 6 18 6s12-2 18-6c0 18-6 34-18 34S14 36 14 18z" fill="#4A2545"/><path d="M24 30c3 3 13 3 16 0" stroke="#F8E7EC" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div><h3>Beard Work</h3><p>Beard work to keep you looking sharp.</p></article>
+      </div>
+      <div class="who">Welcome: <span>Men</span><span>Women</span><span>Children of all ages</span></div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Reviews</span>
+        <h2>Why customers keep coming back to Laura</h2>
+      </div>
+      <div class="rating"><span class="stars">★★★★★</span> 5.0 stars on Google</div>
+      <div class="rgrid">
+        <figure class="review"><div class="stars">★★★★★</div><blockquote>“Absolutely a wonderful experience! A real barber shop and engaging conversation. Great haircut too!”</blockquote><figcaption>Customer review</figcaption></figure>
+        <figure class="review"><div class="stars">★★★★★</div><blockquote>“Laura listens to and responds to customer's desires.”</blockquote><figcaption>Customer review</figcaption></figure>
+        <figure class="review"><div class="stars">★★★★★</div><blockquote>“Been going there for 26 years best barber on this side of the Mississippi.”</blockquote><figcaption>Google review</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Visit</span>
+        <h2>Hours, location &amp; contact</h2>
+      </div>
+      <div class="visit-grid">
+        <div class="panel">
+          <h3>Hours</h3>
+          <table class="hours">
+            <tr><td>Monday</td><td>8 AM – 5 PM</td></tr>
+            <tr><td>Tuesday</td><td>8 AM – 5 PM</td></tr>
+            <tr><td>Wednesday</td><td>8 AM – 5 PM</td></tr>
+            <tr><td>Thursday</td><td>8 AM – 5 PM</td></tr>
+            <tr><td>Friday</td><td>8 AM – 5 PM</td></tr>
+            <tr class="closed"><td>Saturday</td><td>Closed</td></tr>
+            <tr class="closed"><td>Sunday</td><td>Closed</td></tr>
+          </table>
+          <p class="note">Open weekdays only. Call ahead if you're coming later in the day.</p>
+        </div>
+        <div class="panel">
+          <h3>Find us</h3>
+          <p class="addr">309 E Austin St<br>Marshall, TX 75670</p>
+          <ul class="contact-list">
+            <li><a href="tel:+19039264014">(903) 926-4014</a></li>
+            <li><a href="https://www.facebook.com/OfficialLaurasMarshallBarberShop" rel="noopener">Facebook: Laura's Marshall Barber Shop</a></li>
+          </ul>
+          <div class="map">
+            <iframe title="Map to Laura's Marshall Barber Shop" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=309%20E%20Austin%20St%2C%20Marshall%2C%20TX%2075670&output=embed"></iframe>
+          </div>
+          <p style="margin:14px 0 0"><a class="btn btn-plum" href="https://www.google.com/maps/dir/?api=1&destination=309+E+Austin+St,+Marshall,+TX+75670" rel="noopener">Get Directions</a></p>
+        </div>
+        <div class="panel contact" id="contact">
+          <h3>Send a message</h3>
+          <form onsubmit="event.preventDefault(); this.querySelector('.form-note').textContent='Thanks! This demo form is not connected yet. Please call (903) 926-4014.';">
+            <label>Name<input type="text" name="name" autocomplete="name" placeholder="Your name"></label>
+            <label>Phone<input type="tel" name="phone" autocomplete="tel" placeholder="(903) 555-0123"></label>
+            <label>Service
+              <select name="service"><option>Haircut</option><option>Fade &amp; line-up</option><option>Beard work</option><option>Something else</option></select>
+            </label>
+            <label>Message<textarea name="message" placeholder="Preferred day or anything we should know"></textarea></label>
+            <button class="btn btn-rose" type="submit">Send Message</button>
+            <p class="form-note">Prefer to talk? Call <a href="tel:+19039264014">(903) 926-4014</a>.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap fgrid">
+    <a class="brand" href="#top">
+      <span class="mono" aria-hidden="true">L</span>
+      <span class="name">Laura's<span class="sub">Marshall Barber Shop</span></span>
+    </a>
+    <div>309 E Austin St, Marshall, TX 75670 · <a href="tel:+19039264014">(903) 926-4014</a></div>
+    <div class="demo">Demo built by AshtonInc</div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-rose" href="tel:+19039264014">Call (903) 926-4014</a>
+  <a class="btn btn-plum" href="#visit">Hours</a>
+</div>
+</body>
+</html>
