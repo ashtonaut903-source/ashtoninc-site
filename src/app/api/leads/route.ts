@@ -20,6 +20,9 @@ export async function GET(request: Request) {
       trade: lead.trade,
       contact: lead.contact,
       monthlyMissedCalls: lead.monthly_missed_calls,
+      services: lead.services,
+      businessType: lead.business_type,
+      message: lead.message,
       createdAt: lead.created_at,
     })),
   });

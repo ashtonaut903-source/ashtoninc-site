@@ -55,8 +55,10 @@ export async function POST(request: Request) {
 
   const id = randomUUID();
   await sql(
-    `insert into audit_leads (id, name, company, trade, contact, monthly_missed_calls)
-     values ($1, $2, $3, $4, $5, $6)`,
+    `insert into audit_leads (
+       id, name, company, trade, contact, monthly_missed_calls, services, business_type, message
+     )
+     values ($1, $2, $3, $4, $5, $6, $7, $8, $9)`,
     [
       id,
       parsed.data.name,
@@ -64,6 +66,9 @@ export async function POST(request: Request) {
       parsed.data.trade,
       parsed.data.contact,
       parsed.data.monthlyMissedCalls,
+      parsed.data.services.length > 0 ? JSON.stringify(parsed.data.services) : null,
+      parsed.data.businessType || null,
+      parsed.data.message || null,
     ],
   );
 
