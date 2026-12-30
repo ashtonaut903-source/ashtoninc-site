@@ -1,11 +1,18 @@
 import type { Metadata } from "next";
-import { formatLeadWhen, listAuditLeads } from "@/lib/leads";
+import {
+  formatLeadWhen,
+  leadBusinessType,
+  leadMessage,
+  leadMissedCalls,
+  leadServices,
+  listAuditLeads,
+} from "@/lib/leads";
 import { hasLeadsSession, inboxPasswordConfigured } from "@/lib/leads-auth";
 
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Audit requests — AshtonInc",
+  title: "Quote requests — AshtonInc",
   robots: { index: false, follow: false },
 };
 
@@ -42,7 +49,7 @@ export default async function LeadsPage({
     return (
       <main className="leads-page leads-login">
         <p className="eyebrow">Private inbox</p>
-        <h1>Sign in to view audit requests</h1>
+        <h1>Sign in to view quote requests</h1>
         <p className="lede">This inbox is for AshtonInc only. Enter the owner password to continue.</p>
         <form className="leads-login-card" method="post" action="/api/leads/login">
           <label>
@@ -75,8 +82,8 @@ export default async function LeadsPage({
       <div className="leads-toolbar">
         <div>
           <p className="eyebrow">Private inbox</p>
-          <h1>Audit requests</h1>
-          <p className="lede">Submitted from the public AshtonInc audit form.</p>
+          <h1>Quote requests</h1>
+          <p className="lede">Submitted from the public AshtonInc quote form.</p>
         </div>
         <form method="post" action="/api/leads/logout">
           <button className="btn btn-secondary" type="submit">
@@ -85,7 +92,7 @@ export default async function LeadsPage({
         </form>
       </div>
       {leads.length === 0 ? (
-        <p className="empty">No audit requests yet.</p>
+        <p className="empty">No quote requests yet.</p>
       ) : (
         <>
           <ul className="leads-cards">
@@ -99,8 +106,12 @@ export default async function LeadsPage({
                     <dd>{lead.company}</dd>
                   </div>
                   <div>
-                    <dt>Trade</dt>
-                    <dd>{lead.trade}</dd>
+                    <dt>Business type</dt>
+                    <dd>{leadBusinessType(lead)}</dd>
+                  </div>
+                  <div>
+                    <dt>Services</dt>
+                    <dd>{leadServices(lead)}</dd>
                   </div>
                   <div>
                     <dt>Phone or email</dt>
@@ -108,7 +119,11 @@ export default async function LeadsPage({
                   </div>
                   <div>
                     <dt>Missed calls / mo</dt>
-                    <dd>{lead.monthly_missed_calls}</dd>
+                    <dd>{leadMissedCalls(lead)}</dd>
+                  </div>
+                  <div>
+                    <dt>Message</dt>
+                    <dd>{leadMessage(lead)}</dd>
                   </div>
                 </dl>
               </li>
@@ -121,9 +136,11 @@ export default async function LeadsPage({
                   <th>When</th>
                   <th>Name</th>
                   <th>Company</th>
-                  <th>Trade</th>
+                  <th>Business type</th>
+                  <th>Services</th>
                   <th>Phone or email</th>
                   <th>Missed calls / mo</th>
+                  <th>Message</th>
                 </tr>
               </thead>
               <tbody>
@@ -132,9 +149,11 @@ export default async function LeadsPage({
                     <td>{formatLeadWhen(lead.created_at)}</td>
                     <td>{lead.name}</td>
                     <td>{lead.company}</td>
-                    <td>{lead.trade}</td>
+                    <td>{leadBusinessType(lead)}</td>
+                    <td>{leadServices(lead)}</td>
                     <td>{lead.contact}</td>
-                    <td>{lead.monthly_missed_calls}</td>
+                    <td>{leadMissedCalls(lead)}</td>
+                    <td>{leadMessage(lead)}</td>
                   </tr>
                 ))}
               </tbody>

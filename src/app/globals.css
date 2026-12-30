@@ -682,7 +682,8 @@ h3 {
 }
 
 .audit-card input,
-.audit-card select {
+.audit-card select,
+.audit-card textarea {
   width: 100%;
   min-height: 48px;
   padding: 0 12px;
@@ -691,6 +692,50 @@ h3 {
   background: var(--paper);
   color: var(--ink);
   font-size: 16px;
+}
+
+.audit-card textarea {
+  min-height: 112px;
+  padding: 12px;
+  resize: vertical;
+}
+
+.optional {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.service-choices {
+  display: grid;
+  gap: 8px;
+  border: 0;
+  padding: 0;
+}
+
+.service-choices legend {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.audit-card .service-choice {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  font-weight: 600;
+}
+
+.audit-card .service-choice input {
+  width: 22px;
+  height: 22px;
+  min-height: 22px;
+  flex: none;
+  accent-color: var(--copper);
 }
 
 .audit-points {
@@ -856,7 +901,13 @@ h3 {
   text-align: left;
   padding: 12px 14px;
   border-bottom: 1px solid var(--line);
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.lead-card dd {
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .empty {
@@ -921,7 +972,11 @@ h3 {
 
 @media (max-width: 799px) {
   body {
-    padding-bottom: calc(88px + env(safe-area-inset-bottom));
+    padding-bottom: calc(96px + env(safe-area-inset-bottom));
+  }
+
+  .site-footer {
+    padding-bottom: calc(112px + env(safe-area-inset-bottom));
   }
 
   .hero-actions .btn,
